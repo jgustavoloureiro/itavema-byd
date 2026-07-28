@@ -1,0 +1,15 @@
+﻿interface_id,interface_name,direction,domain,frequency,grain,personal,classification,owner_br,owner_cn,mechanism,retention_days
+CN_PRODUCTION_PLAN,Production and allocation plan,China → Brazil,Supply Chain,Weekly,Model / plant / production week,No,Confidential,Supply Planning Brazil,Global Production Planning,Corporate secure transfer,1825
+CN_VIN_MASTER,VIN and vehicle master,China → Brazil,Vehicle Master Data,Daily,VIN,No,Confidential,Vehicle Operations Brazil,Vehicle Master Data,Encrypted API/SFTP,3650
+CN_SHIPMENT_ETA,"Shipment, vessel and ETA",China → Brazil,Logistics,Daily,VIN / shipment / vessel,No,Confidential,International Logistics Brazil,Export Logistics,Encrypted API/SFTP,1825
+CN_PRODUCT_SPEC,"Vehicle, battery and software specification",China → Brazil,Product Engineering,On change,Model / version / software release,No,Restricted,Product Brazil,Global Product Engineering,Controlled product-data hub,3650
+CN_OTA_CAMPAIGN,OTA campaign and software release,China → Brazil,Connected Vehicle,On release,Campaign / software / eligible VIN,Potential,Restricted,Connected Services Brazil,Global Connected Vehicle,Controlled encrypted channel,1825
+CN_WARRANTY_BULLETIN,Warranty and technical bulletins,China → Brazil,Quality,On publication,Bulletin / model / component,No,Restricted,Quality Brazil,Global Quality,Controlled quality portal,3650
+BR_RETAIL_SALES,Dealer retail sales and registrations,Brazil → China,Sales,Daily,Aggregated dealer / model / day,No,Confidential,Sales Operations Brazil,Global Sales Operations,Aggregated secure transfer,1825
+BR_INVENTORY,Dealer inventory and aging,Brazil → China,Inventory,Daily,Dealer / model / status / day,No,Confidential,Dealer Operations Brazil,Global Supply Planning,Aggregated secure transfer,1825
+BR_LEAD_FUNNEL,Lead funnel and campaign performance,Brazil → China,Marketing,Weekly,Channel / model / region / week,No – aggregated,Confidential,CRM and Marketing Brazil,Global Marketing,Aggregated secure transfer,1095
+BR_WARRANTY_CLAIMS,Warranty claims and component quality,Brazil → China,Quality,Weekly,Claim / VIN token / component,Pseudonymized,Restricted,Warranty Brazil,Global Quality,Encrypted restricted transfer,3650
+BR_NPS_VOC,NPS and voice of customer,Brazil → China,Customer Experience,Monthly,Aggregated theme / model / region,No – aggregated,Internal,Customer Experience Brazil,Global Customer Experience,Aggregated secure transfer,1095
+BR_PARTS_DEMAND,Parts demand and backorder,Brazil → China,After-sales,Weekly,Part / dealer / week,No,Confidential,Parts Brazil,Global Parts Supply,Corporate secure transfer,1825
+BR_HOMOLOGATION,"Homologation, regulation and certification status",Brazil → China,Regulatory,On milestone,Model / requirement / milestone,No,Restricted,Regulatory Affairs Brazil,Global Homologation,Controlled regulatory workspace,3650
+BR_COMPETITOR_INTEL,Market and competitor intelligence,Brazil → China,Strategy,Monthly,Brand / model / state / month,No,Confidential,Strategy Brazil,Global Strategy,Aggregated secure transfer,1825

@@ -1,0 +1,26 @@
+﻿store_id,store_name,state,city,brand,unit_type,units_sold,total_revenue_brl,gross_margin_pct,conversion_pct,avg_days_in_stock,sales_nps,estimated_ebitda_brl
+RJ-BYD-BAR-01,BYD Barra da Tijuca,RJ,Rio de Janeiro,BYD,Concessionária + Pós-venda,1049,222014768.36,0.1148,0.1552,33.5,76.9,10720549.44
+RJ-BYD-NIG-01,BYD Nova Iguaçu,RJ,Nova Iguaçu,BYD,Concessionária + Pós-venda,945,200250490.47,0.1147,0.1552,33.2,77.3,9185191.02
+RJ-BYD-BOT-01,BYD Botafogo,RJ,Rio de Janeiro,BYD,Concessionária + Pós-venda,845,182008859.71,0.1138,0.1552,34.0,76.8,8349206.24
+RJ-TOY-DCX-01,Toyota Duque de Caxias,RJ,Duque de Caxias,Toyota,Concessionária + Pós-venda,649,149378642.66,0.1047,0.1704,34.2,76.5,5533293.14
+SP-TOY-VLE-01,Toyota Vila Leopoldina,SP,São Paulo,Toyota,Concessionária + Pós-venda,655,148412354.95,0.1065,0.1704,33.7,77.5,5866398.01
+RJ-TOY-BOT-01,Toyota Botafogo,RJ,Rio de Janeiro,Toyota,Concessionária + Pós-venda,635,139399526.65,0.1034,0.1705,34.0,77.3,4621545.05
+RJ-TOY-SJM-01,Toyota São João de Meriti,RJ,São João de Meriti,Toyota,Concessionária + Pós-venda,589,129938409.33,0.1051,0.1705,33.8,76.5,4519509.27
+SP-TOY-BUT-01,Toyota Butantã,SP,São Paulo,Toyota,Concessionária + Pós-venda,580,125366772.15,0.1042,0.1705,34.1,77.8,4748999.39
+RJ-BYD-REC-01,BYD Recreio,RJ,Rio de Janeiro,BYD,Showroom,573,117865977.92,0.114,0.1553,32.4,77.2,5158925.82
+RJ-BYD-SCO-01,BYD São Conrado,RJ,Rio de Janeiro,BYD,Showroom Shopping,508,109675506.86,0.1157,0.1554,32.9,77.4,5713610.5
+RJ-BYD-BAR-02,BYD Barra Experience,RJ,Rio de Janeiro,BYD,Showroom,525,109271928.88,0.1167,0.1554,33.3,77.9,4909588.55
+SP-VOL-JDE-01,Volvo Jardim Europa,SP,São Paulo,Volvo,Concessionária Premium,234,99003144.56,0.1357,0.1203,41.2,77.3,6492780.2
+SP-VOL-CAM-01,Volvo Campinas,SP,Campinas,Volvo,Concessionária Premium,212,91311720.88,0.1356,0.1203,40.3,78.1,6203643.31
+SP-REN-VLE-01,Renault Vila Leopoldina,SP,São Paulo,Renault,Concessionária + Pós-venda,519,87866689.88,0.099,0.1603,42.8,71.6,2345805.03
+SP-REN-GRU-01,Renault Guarulhos,SP,Guarulhos,Renault,Concessionária + Pós-venda,502,87755707.32,0.0995,0.1603,41.4,72.5,2551735.28
+SP-VOL-VOL-01,Volvo Vila Olímpia,SP,São Paulo,Volvo,Concessionária Premium,209,84000974.62,0.1347,0.1205,41.0,77.0,5921845.35
+RJ-FIA-CGR-01,Fiat Campo Grande,RJ,Rio de Janeiro,Fiat,Concessionária + Pós-venda,674,82924907.58,0.095,0.1854,42.7,73.0,2609906.14
+RJ-FIA-NIG-01,Fiat Nova Iguaçu,RJ,Nova Iguaçu,Fiat,Concessionária + Pós-venda,650,81952426.71,0.0942,0.1854,42.8,73.4,2113504.68
+SP-REN-SJC-01,Renault Pro+ São José dos Campos,SP,São José dos Campos,Renault,Concessionária Pro+,451,76388604.04,0.1,0.1604,41.4,72.3,2541280.2
+SP-REN-TAU-01,Renault Taubaté,SP,Taubaté,Renault,Concessionária + Pós-venda,440,74017772.66,0.1,0.1604,43.1,71.6,2227448.74
+RJ-HYU-DCX-01,Hyundai Duque de Caxias,RJ,Duque de Caxias,Hyundai,Concessionária + Pós-venda,482,72768486.77,0.0999,0.1655,43.0,72.2,2626595.67
+RJ-HYU-CGR-01,Hyundai Campo Grande,RJ,Rio de Janeiro,Hyundai,Concessionária + Pós-venda,479,70469920.51,0.1005,0.1655,43.4,71.8,2548498.05
+SP-GEE-JDE-01,Geely Jardim Europa,SP,São Paulo,Geely,Concessionária,207,41051235.77,0.1199,0.1105,44.1,73.6,2186957.79
+SP-GEE-CAM-01,Geely Campinas,SP,Campinas,Geely,Concessionária,183,36359150.45,0.1194,0.1105,42.6,73.0,1913471.01
+SP-DAF-AGB-01,Dafra Água Branca,SP,São Paulo,Dafra,Motos + Pós-venda,623,22094386.48,0.1493,0.2056,42.9,73.1,1821288.94

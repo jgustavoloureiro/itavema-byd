@@ -1,0 +1,44 @@
+﻿vehicle_id,brand,model,segment,powertrain,reference_price_brl
+VEH-001,BYD,Dolphin Mini,Hatch,Elétrico,119800
+VEH-002,BYD,Dolphin,Hatch,Elétrico,159800
+VEH-003,BYD,Yuan Pro,SUV,Elétrico,189800
+VEH-004,BYD,Song Pro,SUV,Híbrido,199800
+VEH-005,BYD,Song Plus,SUV,Híbrido,249800
+VEH-006,BYD,King,Sedã,Híbrido,179800
+VEH-007,BYD,Seal,Sedã,Elétrico,299800
+VEH-008,BYD,Shark,Picape,Híbrido,379800
+VEH-009,Toyota,Yaris,Hatch,Flex,118000
+VEH-010,Toyota,Corolla,Sedã,Híbrido/Flex,178000
+VEH-011,Toyota,Corolla Cross,SUV,Híbrido/Flex,198000
+VEH-012,Toyota,Hilux,Picape,Diesel,292000
+VEH-013,Toyota,SW4,SUV,Diesel,389000
+VEH-014,Fiat,Mobi,Hatch,Flex,79000
+VEH-015,Fiat,Argo,Hatch,Flex,99000
+VEH-016,Fiat,Pulse,SUV,Flex,132000
+VEH-017,Fiat,Fastback,SUV,Flex/Híbrido,159000
+VEH-018,Fiat,Strada,Picape,Flex,124000
+VEH-019,Fiat,Toro,Picape,Diesel/Flex,188000
+VEH-020,Hyundai,HB20,Hatch,Flex,98000
+VEH-021,Hyundai,HB20S,Sedã,Flex,109000
+VEH-022,Hyundai,Creta,SUV,Flex,158000
+VEH-023,Hyundai,Tucson,SUV,Gasolina,198000
+VEH-024,Hyundai,Kona Hybrid,SUV,Híbrido,219000
+VEH-025,Renault,Kwid,Hatch,Flex,82000
+VEH-026,Renault,Kardian,SUV,Flex,119000
+VEH-027,Renault,Duster,SUV,Flex,148000
+VEH-028,Renault,Oroch,Picape,Flex,153000
+VEH-029,Renault,Kangoo,Utilitário,Elétrico/Combustão,189000
+VEH-030,Renault,Master,Utilitário,Diesel,289000
+VEH-031,Renault,Megane E-Tech,Hatch,Elétrico,279000
+VEH-032,Volvo,EX30,SUV,Elétrico,249000
+VEH-033,Volvo,EX40,SUV,Elétrico,339000
+VEH-034,Volvo,XC60,SUV,Híbrido,459000
+VEH-035,Volvo,XC90,SUV,Híbrido,629000
+VEH-036,Volvo,S60,Sedã,Híbrido,429000
+VEH-037,Geely,EX5,SUV,Elétrico,205000
+VEH-038,Geely,Coolray,SUV,Gasolina,179000
+VEH-039,Geely,Starray,SUV,Híbrido,229000
+VEH-040,Dafra,Citycom 300i,Scooter,Gasolina,30000
+VEH-041,Dafra,Cruisym 300,Scooter,Gasolina,34000
+VEH-042,Dafra,NH 300,Moto,Gasolina,26000
+VEH-043,Dafra,Maxsym 400,Scooter,Gasolina,47000

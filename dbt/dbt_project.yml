@@ -1,0 +1,11 @@
+name: itavema_mobility
+version: '1.0.0'
+config-version: 2
+profile: itavema_mobility
+model-paths: ["models"]
+models:
+  itavema_mobility:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

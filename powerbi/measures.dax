@@ -1,0 +1,68 @@
+-- Tabela calendário recomendada
+Calendario =
+ADDCOLUMNS(
+    CALENDAR(DATE(2025,1,1), DATE(2026,12,31)),
+    "Ano", YEAR([Date]),
+    "Mes", FORMAT([Date], "MMM"),
+    "AnoMes", FORMAT([Date], "YYYY-MM")
+)
+
+Receita Veículos = SUM(FatoVendas[gross_revenue_brl])
+Receita Pós-Venda = SUM(FatoServicos[total_revenue_brl])
+Receita Total = [Receita Veículos] + [Receita Pós-Venda]
+Unidades Vendidas = DISTINCTCOUNT(FatoVendas[sale_id])
+Margem Bruta = SUM(FatoVendas[gross_margin_brl])
+Margem Bruta % = DIVIDE([Margem Bruta], [Receita Veículos])
+Ticket Médio = DIVIDE([Receita Veículos], [Unidades Vendidas])
+Leads = DISTINCTCOUNT(FatoLeads[lead_id])
+Vendas Convertidas = CALCULATE([Leads], FatoLeads[converted] = 1)
+Conversão % = DIVIDE([Vendas Convertidas], [Leads])
+SLA Resposta 30 min % =
+DIVIDE(
+    CALCULATE([Leads], FatoLeads[response_minutes] <= 30),
+    [Leads]
+)
+Estoque 60+ % =
+DIVIDE(
+    SUM(FatoEstoque[aging_60_plus_units]),
+    SUM(FatoEstoque[units_on_hand])
+)
+NPS Vendas = AVERAGE(FatoVendas[nps])
+NPS Pós-Venda = AVERAGE(FatoServicos[nps])
+EBITDA Estimado = SUM(MartLojaMes[estimated_ebitda_brl])
+EBITDA % = DIVIDE([EBITDA Estimado], [Receita Total])
+
+-- Formatação: percentuais devem ser exibidos como 0%, sem casas decimais.
+
+
+-- BYD Global Control Tower
+BYD Sell-out Units = SUM(BYD_Control[sell_out_units])
+BYD Target Units = SUM(BYD_Control[target_units])
+BYD Target Attainment = DIVIDE([BYD Sell-out Units], [BYD Target Units])
+BYD Forecast Accuracy = AVERAGE(BYD_Control[forecast_accuracy_pct])
+BYD Fill Rate = DIVIDE(SUM(BYD_Control[dealer_received_units]), SUM(BYD_Control[allocated_units]))
+BYD Inventory Coverage Days =
+DIVIDE(
+    SUM(BYD_Control[inventory_units]),
+    DIVIDE([BYD Sell-out Units], 30.4)
+)
+BYD End-to-End Lead Time = AVERAGE(BYD_Control[end_to_end_lead_time_days])
+BYD OTA Completion = AVERAGE(BYD_Control[ota_campaign_completion_pct])
+BYD Battery Claim PPM = AVERAGE(BYD_Control[battery_claim_ppm])
+BYD Data Quality = AVERAGE(BYD_Control[data_quality_score_pct])
+BYD HQ Report On Time = AVERAGE(BYD_Control[hq_report_timeliness_pct])
+
+-- Data Exchange
+Interfaces = DISTINCTCOUNT(BYD_DataExchange[interface_id])
+Loads = DISTINCTCOUNT(BYD_DataExchange[exchange_id])
+Data Quality Score = AVERAGE(BYD_DataExchange[data_quality_score_pct])
+Data Completeness = AVERAGE(BYD_DataExchange[completeness_pct])
+Data Validity = AVERAGE(BYD_DataExchange[validity_pct])
+Data Timeliness = AVERAGE(BYD_DataExchange[timeliness_pct])
+Data Reconciliation = AVERAGE(BYD_DataExchange[reconciliation_pct])
+Average Latency Hours = AVERAGE(BYD_DataExchange[avg_latency_hours])
+Critical Loads =
+CALCULATE(
+    [Loads],
+    BYD_DataExchange[status] = "Red"
+)

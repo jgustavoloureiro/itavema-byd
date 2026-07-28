@@ -1,0 +1,11 @@
+﻿asset,grain,owner,classification,primary_key,sla,source
+dim_store,Uma linha por ponto operacional,Rede/Operações,Interna,store_id,Diária,DMS/Master Data
+dim_vehicle,Uma linha por modelo,Produto,Pública/Interna,brand + model,Sob demanda,Catálogo de marcas
+dim_customer,Uma linha por cliente pseudonimizado,CRM,Pessoal,customer_id,Diária,CRM/DMS
+fact_sales,Uma linha por venda,Comercial,Confidencial,sale_id,Intradiária,DMS/ERP
+fact_leads,Uma linha por lead,Marketing/CRM,Pessoal,lead_id,Intradiária,Sites/WhatsApp/CRM
+fact_inventory_monthly,Modelo por loja e mês,Estoque,Confidencial,month + store + model,Diária,DMS/Estoque
+fact_service_orders,Uma linha por ordem de serviço,Pós-venda,Pessoal/Confidencial,service_order_id,Intradiária,Oficina/DMS
+fact_marketing_monthly,"Campanha por mês, marca e canal",Marketing,Interna,campaign_id,Diária,Ads/CRM
+fact_workforce_monthly,Loja por mês,Pessoas,Pessoal/Confidencial,month + store,Mensal,HCM/Folha
+mart_store_month,Loja por mês,BI Corporativo,Interna,month + store,Diária,Gold

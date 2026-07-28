@@ -1,0 +1,317 @@
+[
+  {
+    "arquivo": ".github/workflows/ci.yml",
+    "tamanho_kb": 0.3,
+    "sha256": "a6e589b4d49bce19bffaa701641e46920b8ef6f1e0cbd6258189cb95b6819611"
+  },
+  {
+    "arquivo": ".github/workflows/deploy-pages.yml",
+    "tamanho_kb": 1.0,
+    "sha256": "784bb86cc0e8d8119149ea9b2c49d9170d1892287065aff3e28813e13d998060"
+  },
+  {
+    "arquivo": ".gitignore",
+    "tamanho_kb": 0.2,
+    "sha256": "ca9ecafbe39e0b7dd0ccbe77a57692937d65bd0505a07f0af906c87d983fc29e"
+  },
+  {
+    "arquivo": ".nojekyll",
+    "tamanho_kb": 0.0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "arquivo": "404.html",
+    "tamanho_kb": 923.5,
+    "sha256": "9413264e8e2d606359844de65140032680a76f7063e6b0e90614a5fabed18254"
+  },
+  {
+    "arquivo": "ABRIR_PROJETO_LOCAL.ps1",
+    "tamanho_kb": 0.1,
+    "sha256": "fe2819304c2d24959a4e0c1e7bf0262d6c9df33e3191647734813097cfece9b8"
+  },
+  {
+    "arquivo": "GUIA_PUBLICACAO.md",
+    "tamanho_kb": 1.3,
+    "sha256": "e10bff0df04fcb8fee57c121bb927a34f500c982f254a0d0b05b1df9232f2575"
+  },
+  {
+    "arquivo": "Makefile",
+    "tamanho_kb": 0.2,
+    "sha256": "560d30d227964af6776c704f48596f52b6c78d19361d2899ab795e3e6ac461db"
+  },
+  {
+    "arquivo": "PROJECT_MANIFEST.json",
+    "tamanho_kb": 3.7,
+    "sha256": "5c5c44642c02aacbeb5ef53f42dd466d7f064c9ccb6d5c10b8ace411d68db490"
+  },
+  {
+    "arquivo": "README.md",
+    "tamanho_kb": 1.6,
+    "sha256": "fb4d9e3cf911701538d6c166efac028cd7db62e0e26b4126cc356b2cc72d7d27"
+  },
+  {
+    "arquivo": "airflow/dags/itavema_pipeline.py",
+    "tamanho_kb": 0.8,
+    "sha256": "1c24d47cdf73e2109ba8f40a4eed24f569193d2d80460f580e0988d7d968f6bb"
+  },
+  {
+    "arquivo": "data/curated/mart_brand_kpis.csv",
+    "tamanho_kb": 1.1,
+    "sha256": "da1e0e8bee84da021a9ac30b414a1891389a4fdbde2d9ca1271c7625f986c7d7"
+  },
+  {
+    "arquivo": "data/curated/mart_byd_control_tower.csv",
+    "tamanho_kb": 5.7,
+    "sha256": "d3bacec8b15849f93ec95649cc59fb385db71f020323fdcbd8c6d8e2790caa27"
+  },
+  {
+    "arquivo": "data/curated/mart_marketing_channel_month.csv",
+    "tamanho_kb": 60.9,
+    "sha256": "da339429be92266305d70048c0a8221bddfc7122b3ba60db5b9c04b70fafdf16"
+  },
+  {
+    "arquivo": "data/curated/mart_store_kpis.csv",
+    "tamanho_kb": 3.4,
+    "sha256": "b9be994ad9e95f3e2db8391f9d156bc46c9bf963fa51734354aa7ee529d56737"
+  },
+  {
+    "arquivo": "data/curated/mart_store_month.csv",
+    "tamanho_kb": 98.4,
+    "sha256": "cec627466277882555ce612d45afa3cb4267e249a58d5afbf2beff0b3d942aab"
+  },
+  {
+    "arquivo": "data/raw/dim_byd_data_interface.csv",
+    "tamanho_kb": 3.0,
+    "sha256": "808abac9ddc76599897b1fc29cfe2eb1c173d52a6859aaacb7b7e7ea68ebe8ea"
+  },
+  {
+    "arquivo": "data/raw/dim_customer.csv",
+    "tamanho_kb": 470.3,
+    "sha256": "b429ace53cdb63e7f1d79dd95827d4c16c3d9084f3166435bf8c7d90cba3109f"
+  },
+  {
+    "arquivo": "data/raw/dim_store.csv",
+    "tamanho_kb": 3.0,
+    "sha256": "e2a802e2aa69f54d7781f4ca8023c7549f39c93c95e49836a1bdb4993e528804"
+  },
+  {
+    "arquivo": "data/raw/dim_vehicle.csv",
+    "tamanho_kb": 1.9,
+    "sha256": "75723638f5f46a917f2f7412aa03ac4e6048b9a69fc4f1bd446f4fe50462e6e4"
+  },
+  {
+    "arquivo": "data/raw/fact_byd_data_exchange_monthly.csv",
+    "tamanho_kb": 67.8,
+    "sha256": "f218776b9365fb05a6d0da60c1df210511b348efb16430130fd00ed68b658236"
+  },
+  {
+    "arquivo": "data/raw/fact_byd_global_control_monthly.csv",
+    "tamanho_kb": 5.7,
+    "sha256": "d3bacec8b15849f93ec95649cc59fb385db71f020323fdcbd8c6d8e2790caa27"
+  },
+  {
+    "arquivo": "data/raw/fact_byd_model_control_monthly.csv",
+    "tamanho_kb": 9.5,
+    "sha256": "3610e4c8a1360f77858569fdbcbf298bf10fce3c1285154eafb8a5f187f368c7"
+  },
+  {
+    "arquivo": "data/raw/fact_inventory_monthly.csv",
+    "tamanho_kb": 156.9,
+    "sha256": "7706f0685b72fd9c26314007dd0d7d44536fbfbd88caee9b5d5cc5bc6ba0eb3c"
+  },
+  {
+    "arquivo": "data/raw/fact_leads.csv",
+    "tamanho_kb": 8787.2,
+    "sha256": "6acf59cddccfdf3130b65e95de7a0d289692f2a9a93f547d5e7a0af96696e7a7"
+  },
+  {
+    "arquivo": "data/raw/fact_marketing_monthly.csv",
+    "tamanho_kb": 41.9,
+    "sha256": "a7700dcba0477c40e4c608988ecd40be2ff524bf8a4abfef017081e69138bb09"
+  },
+  {
+    "arquivo": "data/raw/fact_sales.csv",
+    "tamanho_kb": 2627.6,
+    "sha256": "38c26945e77a3c90bdbbc992d05bc776cd40550fd0ae633ea7d7954263c4c450"
+  },
+  {
+    "arquivo": "data/raw/fact_service_orders.csv",
+    "tamanho_kb": 4184.1,
+    "sha256": "5e1f56bf36100f6f85059b3337c2bbaff250bd47c9b048b054fc1613c586bfc3"
+  },
+  {
+    "arquivo": "data/raw/fact_workforce_monthly.csv",
+    "tamanho_kb": 23.2,
+    "sha256": "784ba931af0997ca8cb646cc79efaf4d410f2d835e49d8f28615e5ffec4b4dcc"
+  },
+  {
+    "arquivo": "dbt/dbt_project.yml",
+    "tamanho_kb": 0.2,
+    "sha256": "46879e157f6d44cb4a4b393343af9e0fb5f592adc92f8472d54a3615d2d89852"
+  },
+  {
+    "arquivo": "dbt/models/marts/fct_sales_monthly.sql",
+    "tamanho_kb": 0.4,
+    "sha256": "ea88b309e83201ef9a91ea5293ec4fce831bcd234ac67a5a67198e4abdb8d097"
+  },
+  {
+    "arquivo": "dbt/models/schema.yml",
+    "tamanho_kb": 0.3,
+    "sha256": "402397e45aca839f8a1c288e234891227e6e1acefa0a167a3f88f3b945312358"
+  },
+  {
+    "arquivo": "dbt/models/staging/stg_sales.sql",
+    "tamanho_kb": 0.4,
+    "sha256": "6012b9ea1139a745c2a0b2a2cab92c861e4377cefeead2a5525daa2598568979"
+  },
+  {
+    "arquivo": "docker-compose.yml",
+    "tamanho_kb": 0.5,
+    "sha256": "b4e7f418f0f0d21505720ef86ba1522543a9acd09b471341f0f5fd4f355e0132"
+  },
+  {
+    "arquivo": "docs/.nojekyll",
+    "tamanho_kb": 0.0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "arquivo": "docs/01_architecture.md",
+    "tamanho_kb": 1.6,
+    "sha256": "1e1a010ad4017ed2d4bddbe42cf4d99e16e985ee32ef5a6d9e3f0096fd64c8f0"
+  },
+  {
+    "arquivo": "docs/02_data_products.md",
+    "tamanho_kb": 1.3,
+    "sha256": "71fab8a066d29d9bee2d83bb4b9054935214f75cd8c2f361d8ec6c799a3daf04"
+  },
+  {
+    "arquivo": "docs/03_governance_lgpd.md",
+    "tamanho_kb": 1.0,
+    "sha256": "a4ca66ccb89d921547546ed49978ff928a910d6d5ee11ee6827701b36ff5003e"
+  },
+  {
+    "arquivo": "docs/04_data_science_mlops.md",
+    "tamanho_kb": 1.4,
+    "sha256": "37cb08b883bae250d70d14c9d37ab701d2b9bc0989317829cd2b7a850f384e0e"
+  },
+  {
+    "arquivo": "docs/05_roadmap_90_days.md",
+    "tamanho_kb": 0.9,
+    "sha256": "704b30bf56dd8830274ecc416cc0ebb058f69106f04e20daeebfe8c8d57e0dbc"
+  },
+  {
+    "arquivo": "docs/06_byd_brazil_china_control_tower.md",
+    "tamanho_kb": 2.9,
+    "sha256": "c2cca1d62e2a5504659f9f74c26070137cfc7a6aacf0a04ff51c4397528889ad"
+  },
+  {
+    "arquivo": "docs/07_byd_data_contracts_br_cn.md",
+    "tamanho_kb": 1.3,
+    "sha256": "47214f7bb95098051c8b6ab08856fdb6b0ce34fea47cc4b3a1f898c8e674d73a"
+  },
+  {
+    "arquivo": "docs/byd_hq_reporting_dictionary.csv",
+    "tamanho_kb": 2.1,
+    "sha256": "96f4acf6b68aa349043bdabdb0266fa62e806641e519ecd777e2f407f5a380e8"
+  },
+  {
+    "arquivo": "docs/data_catalog.csv",
+    "tamanho_kb": 1.0,
+    "sha256": "1cb033aff23312f4d07d1cc0d5c53e41453fd5ff75659bc7639cc6495fb1f2bd"
+  },
+  {
+    "arquivo": "docs/index.html",
+    "tamanho_kb": 923.5,
+    "sha256": "9413264e8e2d606359844de65140032680a76f7063e6b0e90614a5fabed18254"
+  },
+  {
+    "arquivo": "index.html",
+    "tamanho_kb": 923.5,
+    "sha256": "9413264e8e2d606359844de65140032680a76f7063e6b0e90614a5fabed18254"
+  },
+  {
+    "arquivo": "powerbi/measures.dax",
+    "tamanho_kb": 2.6,
+    "sha256": "f26a2d43128e18e84ebb77809881579ec8b570abda1bd222b6dc60991462c372"
+  },
+  {
+    "arquivo": "powerbi/page_blueprint.md",
+    "tamanho_kb": 1.6,
+    "sha256": "9708917fae772355bef5988782c467b934236cbf99e00e99f70f749fc7cab85c"
+  },
+  {
+    "arquivo": "publicar_no_github.ps1",
+    "tamanho_kb": 1.1,
+    "sha256": "adb88310f392c1bb6f9fc085f53820df30271482a01aeb659b8b231c6fa4529c"
+  },
+  {
+    "arquivo": "requirements.txt",
+    "tamanho_kb": 0.1,
+    "sha256": "e2c791e91f7e644256efac9272d2d96ae79a3b73fc7e9d3ff508e60b39df4a2d"
+  },
+  {
+    "arquivo": "robots.txt",
+    "tamanho_kb": 0.1,
+    "sha256": "dfa41b768f75517321f634df41424290b867a8173cad8ce91aeff62e30a82f80"
+  },
+  {
+    "arquivo": "sitemap.xml",
+    "tamanho_kb": 0.2,
+    "sha256": "f46040e30ca91f92bb988bf956248e2a76d60dd65f205a8f3a97478ca87ae2fd"
+  },
+  {
+    "arquivo": "sql/01_star_schema.sql",
+    "tamanho_kb": 1.8,
+    "sha256": "e9e020ef227e016dc031e7f3e2bab33fcfec0015178ca3e1c7a0e7f905b28233"
+  },
+  {
+    "arquivo": "sql/02_business_queries.sql",
+    "tamanho_kb": 1.2,
+    "sha256": "71b70f8ecb7cb314b7c45cb04c4399b060da23fec49aa21414ce251667c7c1e0"
+  },
+  {
+    "arquivo": "src/etl/run_pipeline.py",
+    "tamanho_kb": 2.3,
+    "sha256": "f086ece5369436e6133b2bdc060dce712fe1c2c21fc33f145922edf40835c5f0"
+  },
+  {
+    "arquivo": "src/generate_demo_data.py",
+    "tamanho_kb": 0.4,
+    "sha256": "b9be42389bf72bcb29bab0032a32302113873ca9ab184d400a1e8b8f9c376081"
+  },
+  {
+    "arquivo": "src/ml/customer_churn.py",
+    "tamanho_kb": 1.7,
+    "sha256": "82a7d9215e2708f4f80b00ea169356bfa2d7dc0c78a53c802e51db5a44ab23cb"
+  },
+  {
+    "arquivo": "src/ml/forecast_demand.py",
+    "tamanho_kb": 1.3,
+    "sha256": "c0c06b09836b330991a52576cfd88c91b4a1870c49bb19b8858f0e3c14a58b41"
+  },
+  {
+    "arquivo": "src/ml/train_lead_scoring.py",
+    "tamanho_kb": 1.4,
+    "sha256": "e9f8bb0fa3d446c74f5c802d75068bd961ec5711d17769a5cbc433e219a4cfa1"
+  },
+  {
+    "arquivo": "tests/test_quality.py",
+    "tamanho_kb": 0.8,
+    "sha256": "cb0a90c1001f3c3bdc9a61a6fd67b8b5240b67411b960b1f42ba42c0842b97d2"
+  },
+  {
+    "arquivo": "workbook/BYD_Control_Tower_preview.png",
+    "tamanho_kb": 276.9,
+    "sha256": "4cfb98f2b35be5dcba04a70e9db9f97ad24c8c7b67e4aeb63333f54eef2cdd1a"
+  },
+  {
+    "arquivo": "workbook/Itavema_Mobility_Intelligence.xlsx",
+    "tamanho_kb": 19.9,
+    "sha256": "cd1202efe024387193e76aa8d92e429868b1ead8175597d88fa28a8c6cd5d74c"
+  },
+  {
+    "arquivo": "workbook/Itavema_Mobility_Intelligence_v2.xlsx",
+    "tamanho_kb": 58.7,
+    "sha256": "aa3b569cf41be599f5e60d8afcfa6b1b4ccd7502fe00df4db7a7f2dc181fff8d"
+  }
+]

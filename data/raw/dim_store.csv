@@ -1,0 +1,26 @@
+﻿store_id,store_name,state,city,district,brand,unit_type,capacity_factor,latitude_demo,longitude_demo
+RJ-BYD-BAR-01,BYD Barra da Tijuca,RJ,Rio de Janeiro,Barra da Tijuca,BYD,Concessionária + Pós-venda,1.3,-22.86917,-43.12612
+RJ-BYD-BAR-02,BYD Barra Experience,RJ,Rio de Janeiro,Barra da Tijuca,BYD,Showroom,0.75,-22.91167,-43.13859
+RJ-BYD-NIG-01,BYD Nova Iguaçu,RJ,Nova Iguaçu,Vila Nova,BYD,Concessionária + Pós-venda,1.1,-22.72415,-43.44265
+RJ-BYD-BOT-01,BYD Botafogo,RJ,Rio de Janeiro,Botafogo,BYD,Concessionária + Pós-venda,1.0,-22.89087,-43.14861
+RJ-BYD-REC-01,BYD Recreio,RJ,Rio de Janeiro,Recreio,BYD,Showroom,0.78,-22.90875,-43.1449
+RJ-BYD-SCO-01,BYD São Conrado,RJ,Rio de Janeiro,São Conrado,BYD,Showroom Shopping,0.7,-22.8804,-43.12858
+RJ-TOY-DCX-01,Toyota Duque de Caxias,RJ,Duque de Caxias,Parque Santa Marta,Toyota,Concessionária + Pós-venda,1.1,-22.79659,-43.28434
+RJ-TOY-SJM-01,Toyota São João de Meriti,RJ,São João de Meriti,Centro,Toyota,Concessionária + Pós-venda,0.98,-22.8513,-43.39561
+RJ-TOY-BOT-01,Toyota Botafogo,RJ,Rio de Janeiro,Botafogo,Toyota,Concessionária + Pós-venda,1.05,-22.92781,-43.20395
+SP-TOY-VLE-01,Toyota Vila Leopoldina,SP,São Paulo,Vila Leopoldina,Toyota,Concessionária + Pós-venda,1.12,-23.577,-46.62847
+SP-TOY-BUT-01,Toyota Butantã,SP,São Paulo,Butantã,Toyota,Concessionária + Pós-venda,1.0,-23.5266,-46.67292
+RJ-FIA-CGR-01,Fiat Campo Grande,RJ,Rio de Janeiro,Campo Grande,Fiat,Concessionária + Pós-venda,1.05,-22.92766,-43.20783
+RJ-FIA-NIG-01,Fiat Nova Iguaçu,RJ,Nova Iguaçu,Vila Nova,Fiat,Concessionária + Pós-venda,1.0,-22.79956,-43.47151
+RJ-HYU-DCX-01,Hyundai Duque de Caxias,RJ,Duque de Caxias,Parque Duque,Hyundai,Concessionária + Pós-venda,1.0,-22.82177,-43.2931
+RJ-HYU-CGR-01,Hyundai Campo Grande,RJ,Rio de Janeiro,Campo Grande,Hyundai,Concessionária + Pós-venda,0.95,-22.93446,-43.17232
+SP-REN-GRU-01,Renault Guarulhos,SP,Guarulhos,Vila das Palmeiras,Renault,Concessionária + Pós-venda,1.0,-23.49173,-46.52561
+SP-REN-VLE-01,Renault Vila Leopoldina,SP,São Paulo,Vila Leopoldina,Renault,Concessionária + Pós-venda,1.08,-23.55913,-46.66952
+SP-REN-SJC-01,Renault Pro+ São José dos Campos,SP,São José dos Campos,Jardim Alvorada,Renault,Concessionária Pro+,0.92,-23.24819,-45.94681
+SP-REN-TAU-01,Renault Taubaté,SP,Taubaté,Centro,Renault,Concessionária + Pós-venda,0.88,-23.0127,-45.54123
+SP-VOL-VOL-01,Volvo Vila Olímpia,SP,São Paulo,Vila Olímpia,Volvo,Concessionária Premium,0.82,-23.50342,-46.58621
+SP-VOL-JDE-01,Volvo Jardim Europa,SP,São Paulo,Jardim Europa,Volvo,Concessionária Premium,0.92,-23.56528,-46.62075
+SP-VOL-CAM-01,Volvo Campinas,SP,Campinas,Chácara da Barra,Volvo,Concessionária Premium,0.86,-22.91569,-47.05803
+SP-GEE-JDE-01,Geely Jardim Europa,SP,São Paulo,Jardim Paulista,Geely,Concessionária,0.62,-23.58901,-46.60701
+SP-GEE-CAM-01,Geely Campinas,SP,Campinas,Chácara da Barra,Geely,Concessionária,0.58,-22.88408,-47.07837
+SP-DAF-AGB-01,Dafra Água Branca,SP,São Paulo,Água Branca,Dafra,Motos + Pós-venda,0.82,-23.53085,-46.66355

@@ -1,0 +1,16 @@
+version: 2
+models:
+  - name: stg_sales
+    columns:
+      - name: sale_id
+        tests: [not_null, unique]
+      - name: store_id
+        tests: [not_null]
+      - name: gross_revenue_brl
+        tests: [not_null]
+  - name: fct_sales_monthly
+    columns:
+      - name: month
+        tests: [not_null]
+      - name: store_id
+        tests: [not_null]

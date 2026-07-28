@@ -1,0 +1,14 @@
+﻿field_name,pt_br,english,direction,frequency,grain,classification,description
+reporting_month,Mês de referência,Reporting month,Brazil → China,Monthly,Country / month,Internal,Competência do arquivo no padrão ISO YYYY-MM.
+dealer_code,Código da concessionária,Dealer code,Brazil → China,Daily,Dealer,Confidential,Identificador corporativo padronizado; sem nome de pessoa.
+model_code_global,Código global do modelo,Global model code,Both,Daily,Model,Confidential,Chave mestre recebida da matriz e usada em todos os fatos.
+sell_in_units,Unidades faturadas ao dealer,Sell-in units,Brazil → China,Daily,Dealer / model / day,Confidential,Movimento da operação/importador para a rede.
+sell_out_units,Unidades vendidas ao cliente,Sell-out units,Brazil → China,Daily,Dealer / model / day,Confidential,"Venda varejo agregada, sem identificação do cliente."
+inventory_units,Estoque disponível,Available inventory units,Brazil → China,Daily,Dealer / model / status,Confidential,Estoque físico e em trânsito segregados por status.
+aging_60_plus_units,Estoque com 60 dias ou mais,Inventory aged 60+ days,Brazil → China,Daily,Dealer / model,Confidential,Indicador de capital parado e risco comercial.
+production_plan_units,Plano de produção,Production plan units,China → Brazil,Weekly,Plant / model / week,Restricted,Volume planejado para produção e alocação.
+shipment_eta,Previsão de chegada do embarque,Shipment estimated arrival,China → Brazil,Daily,Shipment / vessel,Confidential,Data/hora UTC e porto de destino.
+vin_token,Token do chassi,VIN token,Both,Daily,Vehicle,Restricted,Tokenização para análises de garantia e software.
+warranty_claim_code,Código da garantia,Warranty claim code,Brazil → China,Weekly,Claim / component,Restricted,"Falha, componente, sintoma e resolução; sem dados diretos do cliente."
+ota_campaign_id,Campanha OTA,OTA campaign ID,China → Brazil,On release,Campaign / version,Restricted,"Pacote, elegibilidade, versão e janela de implantação."
+data_quality_score,Índice de qualidade do arquivo,Data quality score,Both,Per load,Interface / load,Internal,"Completude, validade, prazo e reconciliação."
