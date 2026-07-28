@@ -1,7 +1,39 @@
 [
   {
+    "file": ".gitattributes",
+    "size_kb": 0.5
+  },
+  {
     "file": ".github/workflows/ci.yml",
     "size_kb": 0.3
+  },
+  {
+    "file": ".github/workflows/deploy-pages.yml",
+    "size_kb": 1.0
+  },
+  {
+    "file": ".gitignore",
+    "size_kb": 0.2
+  },
+  {
+    "file": ".nojekyll",
+    "size_kb": 0.0
+  },
+  {
+    "file": "404.html",
+    "size_kb": 0.4
+  },
+  {
+    "file": "ABRIR_PROJETO_LOCAL.ps1",
+    "size_kb": 0.2
+  },
+  {
+    "file": "ARQUIVOS_DO_REPOSITORIO.json",
+    "size_kb": 9.8
+  },
+  {
+    "file": "GUIA_PUBLICACAO.md",
+    "size_kb": 0.9
   },
   {
     "file": "Makefile",
@@ -9,15 +41,27 @@
   },
   {
     "file": "PROJECT_MANIFEST.json",
-    "size_kb": 2.7
+    "size_kb": 3.7
   },
   {
     "file": "README.md",
-    "size_kb": 4.0
+    "size_kb": 1.9
   },
   {
     "file": "airflow/dags/itavema_pipeline.py",
     "size_kb": 0.8
+  },
+  {
+    "file": "assets/css/styles.css",
+    "size_kb": 7.7
+  },
+  {
+    "file": "assets/js/app.js",
+    "size_kb": 28.1
+  },
+  {
+    "file": "assets/js/dashboard-data.js",
+    "size_kb": 875.4
   },
   {
     "file": "data/curated/mart_brand_kpis.csv",
@@ -112,6 +156,10 @@
     "size_kb": 0.5
   },
   {
+    "file": "docs/.nojekyll",
+    "size_kb": 0.0
+  },
+  {
     "file": "docs/01_architecture.md",
     "size_kb": 1.6
   },
@@ -148,8 +196,12 @@
     "size_kb": 1.0
   },
   {
+    "file": "docs/index.html",
+    "size_kb": 0.3
+  },
+  {
     "file": "index.html",
-    "size_kb": 922.7
+    "size_kb": 12.4
   },
   {
     "file": "powerbi/measures.dax",
@@ -160,8 +212,20 @@
     "size_kb": 1.6
   },
   {
+    "file": "publicar_no_github.ps1",
+    "size_kb": 2.0
+  },
+  {
     "file": "requirements.txt",
     "size_kb": 0.1
+  },
+  {
+    "file": "robots.txt",
+    "size_kb": 0.1
+  },
+  {
+    "file": "sitemap.xml",
+    "size_kb": 0.2
   },
   {
     "file": "sql/01_star_schema.sql",
@@ -197,7 +261,7 @@
   },
   {
     "file": "workbook/BYD_Control_Tower_preview.png",
-    "size_kb": 281.4
+    "size_kb": 276.9
   },
   {
     "file": "workbook/Itavema_Mobility_Intelligence.xlsx",

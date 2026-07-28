@@ -1,6 +1,8 @@
-# Itavema Mobility Intelligence 2.0
+# Itavema BYD Mobility Intelligence
 
-Projeto completo de dados para uma operação automotiva multimarca, com uma **BYD Global Data & Operations Control Tower — Brasil ↔ China**.
+Projeto demonstrativo completo de dados para uma operação automotiva multimarca, incluindo uma **BYD Global Data & Operations Control Tower — Brasil ↔ China**.
+
+> Projeto independente e não oficial. Todos os dados são sintéticos e destinados a portfólio.
 
 ## Dashboard
 
@@ -8,59 +10,47 @@ Após ativar o GitHub Pages:
 
 **https://jgustavoloureiro.github.io/itavema-byd/**
 
-Para abrir localmente, execute [`index.html`](index.html).
+## Arquitetura do repositório
 
-## Escopo
+- `index.html`: página principal do dashboard.
+- `assets/css/styles.css`: identidade visual e responsividade.
+- `assets/js/app.js`: interações, filtros, gráficos e insights.
+- `assets/js/dashboard-data.js`: dados demonstrativos gerados.
+- `src/etl`: pipeline de engenharia de dados.
+- `src/ml`: lead scoring, forecast e churn.
+- `sql`: modelo estrela e consultas de negócio.
+- `dbt`: staging, marts e testes.
+- `airflow`: DAG de orquestração.
+- `data/raw`: fatos e dimensões sintéticas.
+- `data/curated`: marts analíticos.
+- `powerbi`: medidas DAX e blueprint das páginas.
+- `docs`: arquitetura, governança, data contracts e dicionário BR–China.
+- `workbook`: material executivo em Excel.
+- `.github/workflows`: CI e publicação automática no GitHub Pages.
 
-- Visão executiva multimarca.
-- Comercial, leads, conversão e SLA.
-- Estoque, aging, giro, margem e capital empregado.
-- Rede de lojas e desempenho regional.
-- Pós-venda, peças, NPS, prazo e retorno.
+## Conteúdo analítico
+
+- Receita, unidades, margem e EBITDA.
+- Funil de leads, canais, conversão e SLA.
+- Estoque, aging, cobertura, giro e capital empregado.
+- Rede de lojas, cidades, estados e benchmark.
+- Pós-venda, peças, prazo, NPS e retorno.
 - Marketing, CPL, CAC e ROAS.
 - BYD Brasil ↔ China: meta, forecast, produção, alocação, embarque, porto, desembaraço e dealer.
-- Bateria, garantia, peças, software e OTA.
-- Contratos e qualidade das interfaces internacionais.
-- Engenharia, ciência, arquitetura e governança de dados.
-
-## Estrutura do repositório
-
-```text
-itavema-byd/
-├── index.html
-├── 404.html
-├── .nojekyll
-├── .github/workflows/deploy-pages.yml
-├── data/
-│   ├── raw/
-│   └── curated/
-├── src/
-│   ├── etl/
-│   └── ml/
-├── sql/
-├── dbt/
-├── airflow/
-├── powerbi/
-├── docs/
-├── tests/
-├── workbook/
-├── publicar_no_github.ps1
-└── GUIA_PUBLICACAO.md
-```
+- Garantia, bateria, peças, software e OTA.
+- Qualidade e governança das interfaces internacionais.
 
 ## Publicação
 
-Consulte [`GUIA_PUBLICACAO.md`](GUIA_PUBLICACAO.md) ou execute:
+No PowerShell:
 
 ```powershell
 Set-ExecutionPolicy -Scope Process Bypass
 .\publicar_no_github.ps1
 ```
 
+Depois selecione `GitHub Actions` em `Settings > Pages`.
+
 ## Autoria
 
 Desenvolvido por **José Gustavo Loureiro Campos Silva**.
-
-## Aviso
-
-Projeto independente e não oficial. Todos os dados são sintéticos e destinados a portfólio e demonstração técnica.

@@ -1,0 +1,15 @@
+# Arquivos gerados e bases não devem dominar as estatísticas do GitHub Linguist.
+assets/js/dashboard-data.js linguist-generated=true
+data/** linguist-generated=true
+workbook/** linguist-generated=true
+docs/index.html linguist-generated=true
+404.html linguist-generated=true
+
+# Classificação explícita dos códigos-fonte do projeto.
+*.py linguist-detectable=true
+*.sql linguist-detectable=true
+*.ps1 linguist-detectable=true
+*.js linguist-detectable=true
+*.css linguist-detectable=true
+*.html linguist-detectable=true
+*.dax linguist-detectable=true

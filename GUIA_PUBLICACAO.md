@@ -1,59 +1,42 @@
-# Como publicar o Itavema BYD no GitHub Pages
+# Guia de publicação — Itavema BYD
 
-## Repositório
+## Estrutura pronta
 
-`https://github.com/jgustavoloureiro/itavema-byd`
+O arquivo `index.html` está na raiz. O frontend foi dividido em:
 
-## URL esperada
+- `assets/css/styles.css`
+- `assets/js/app.js`
+- `assets/js/dashboard-data.js`
 
-`https://jgustavoloureiro.github.io/itavema-byd/`
+O arquivo `.gitattributes` impede que a base JavaScript gerada distorça as linguagens do repositório.
 
-## Estrutura já preparada
+## Publicar no repositório vazio
 
-- `index.html` na raiz.
-- `404.html` para fallback.
-- `.nojekyll` para publicação estática.
-- Workflow automático em `.github/workflows/deploy-pages.yml`.
-- Cópia alternativa em `docs/index.html`.
-- Dashboard autônomo: não precisa de Node, Python, banco ou API para abrir.
-
-## Publicar pelo PowerShell
-
-Depois de extrair o ZIP, abra a pasta `itavema-byd` no PowerShell e execute:
+1. Extraia todo o ZIP dentro da pasta local `itavema-byd`.
+2. Abra o PowerShell nessa pasta.
+3. Execute:
 
 ```powershell
 Set-ExecutionPolicy -Scope Process Bypass
 .\publicar_no_github.ps1
 ```
 
-Depois, no GitHub:
+## Ativar o GitHub Pages
 
-1. Abra `Settings`.
-2. Entre em `Pages`.
-3. Em `Build and deployment`, selecione `GitHub Actions`.
-4. Abra a aba `Actions` e acompanhe `Deploy GitHub Pages`.
+No repositório:
 
-## Alternativa sem workflow
+1. `Settings`
+2. `Pages`
+3. Em `Source`, selecione `GitHub Actions`
+4. Abra a aba `Actions` e aguarde o workflow `Deploy GitHub Pages` ficar verde.
 
-Em `Settings > Pages`, use:
+Site esperado:
 
-- Source: `Deploy from a branch`
-- Branch: `main`
-- Folder: `/(root)`
+`https://jgustavoloureiro.github.io/itavema-byd/`
 
-Como o `index.html` está na raiz, o projeto também funciona por esse método.
+## Abrir localmente
 
-## Atualizações futuras
-
-```powershell
-git add .
-git commit -m "Atualiza dashboard Itavema BYD"
-git push
-```
-
-## Teste local
-
-Dê dois cliques em `index.html` ou execute:
+O dashboard funciona por arquivo, mas o modo mais seguro é:
 
 ```powershell
 .\ABRIR_PROJETO_LOCAL.ps1
